@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-body;
+  }
+}
+
+@layer components {
+  .landing-shell {
+    @apply relative overflow-hidden rounded-[36px] bg-[#d65a31] text-[var(--text-primary)] shadow-premium;
+  }
+
+  .landing-link {
+    @apply relative text-sm font-medium text-[var(--text-primary)]/85 transition hover:text-[var(--text-primary)];
+  }
+
+  .landing-link::after {
+    content: "";
+    @apply absolute -bottom-1 left-0 h-0.5 w-full scale-x-0 bg-white/80 transition-transform duration-200;
+    transform-origin: left;
+  }
+
+  .landing-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  .landing-fade-word {
+    @apply pointer-events-none absolute font-heading font-black uppercase leading-none tracking-[-0.08em] text-[var(--text-primary)]/10;
+  }
+}

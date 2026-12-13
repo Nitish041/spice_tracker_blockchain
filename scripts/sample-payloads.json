@@ -1,0 +1,31 @@
+{
+  "loginUsers": [
+    {
+      "email": "farmer@test.com",
+      "password": "password123",
+      "role": "farmer"
+    },
+    {
+      "email": "processor@test.com",
+      "password": "password123",
+      "role": "processor"
+    },
+    {
+      "email": "exporter@test.com",
+      "password": "password123",
+      "role": "exporter"
+    },
+    {
+      "email": "admin@test.com",
+      "password": "password123",
+      "role": "admin"
+    }
+  ],
+  "sampleBatch": {
+    "productType": "coffee",
+    "origin": "Coorg, Karnataka, India",
+    "harvestDate": "2026-03-18",
+    "quantity": 480,
+    "farmerName": "Anita Joseph"
+  }
+}
